@@ -1,0 +1,14 @@
+C:\Users\Hp\Desktop\C# Exam 3\Exam\bin\Debug\net9.0\Exam.exe
+C:\Users\Hp\Desktop\C# Exam 3\Exam\bin\Debug\net9.0\Exam.deps.json
+C:\Users\Hp\Desktop\C# Exam 3\Exam\bin\Debug\net9.0\Exam.runtimeconfig.json
+C:\Users\Hp\Desktop\C# Exam 3\Exam\bin\Debug\net9.0\Exam.dll
+C:\Users\Hp\Desktop\C# Exam 3\Exam\bin\Debug\net9.0\Exam.pdb
+C:\Users\Hp\Desktop\C# Exam 3\Exam\obj\Debug\net9.0\Exam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\Desktop\C# Exam 3\Exam\obj\Debug\net9.0\Exam.AssemblyInfoInputs.cache
+C:\Users\Hp\Desktop\C# Exam 3\Exam\obj\Debug\net9.0\Exam.AssemblyInfo.cs
+C:\Users\Hp\Desktop\C# Exam 3\Exam\obj\Debug\net9.0\Exam.csproj.CoreCompileInputs.cache
+C:\Users\Hp\Desktop\C# Exam 3\Exam\obj\Debug\net9.0\Exam.dll
+C:\Users\Hp\Desktop\C# Exam 3\Exam\obj\Debug\net9.0\refint\Exam.dll
+C:\Users\Hp\Desktop\C# Exam 3\Exam\obj\Debug\net9.0\Exam.pdb
+C:\Users\Hp\Desktop\C# Exam 3\Exam\obj\Debug\net9.0\Exam.genruntimeconfig.cache
+C:\Users\Hp\Desktop\C# Exam 3\Exam\obj\Debug\net9.0\ref\Exam.dll
